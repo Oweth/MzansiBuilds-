@@ -1,16 +1,40 @@
-# React + Vite
+# MzansiBuilds
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MzansiBuilds is a project focused on building and managing construction projects in South Africa (Mzansi). It provides tools for project planning, resource allocation, and progress tracking to streamline the building process.
 
-Currently, two official plugins are available:
+## How It Works
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project consists of a web application built with Node.js and Express for the backend, and React for the frontend. It uses a MongoDB database to store project data, including plans, materials, and timelines.
 
-## React Compiler
+### Key Features:
+- **Project Creation**: Users can create new building projects by inputting details like location, budget, and required materials.
+- **Resource Management**: Allocate and track resources such as labor, equipment, and supplies.
+- **Progress Tracking**: Update and monitor project milestones, with automated notifications for delays.
+- **Reporting**: Generate reports on project status, costs, and timelines.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Architecture:
+- **Backend**: Handles API requests, data validation, and business logic.
+- **Frontend**: Provides a user interface for interacting with projects.
+- **Database**: Stores all project-related information securely.
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository: `git clone https://github.com/yourusername/mzansibuilds.git`
+2. Navigate to the project directory: `cd mzansibuilds`
+3. Install dependencies: `npm install`
+4. Set up MongoDB and configure environment variables in `.env`.
+5. Start the server: `npm start`
+
+## Usage
+
+1. Open the application in your browser at `http://localhost:3000`.
+2. Log in or register a new account.
+3. Create a new project and start managing it.
+
+## Contributing
+
+Contributions are welcome. Please fork the repository and submit a pull request.
+
+## License
+
+This project is licensed under the MIT License.
