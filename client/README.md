@@ -4,13 +4,13 @@ MzansiBuilds is a project focused on building and managing construction projects
 
 ## How It Works
 
-The project consists of a web application built with Node.js and Express for the backend, and React for the frontend. It uses a MongoDB database to store project data, including plans, materials, and timelines.
+The project consists of a web application built with Node.js and Express for the backend, and React for the frontend. It uses a Firebase to store project data, including plans, materials, and timelines.
 
 ### Key Features:
-- **Project Creation**: Users can create new building projects by inputting details like location, budget, and required materials.
+- **Project Creation**: Users can create new building projects by inputting projects details.
 - **Resource Management**: Allocate and track resources such as labor, equipment, and supplies.
-- **Progress Tracking**: Update and monitor project milestones, with automated notifications for delays.
-- **Reporting**: Generate reports on project status, costs, and timelines.
+- **Progress Tracking**: Update and monitor project milestones.
+- **Reporting**: Can track project status.
 
 ### Architecture:
 - **Backend**: Handles API requests, data validation, and business logic.
@@ -22,18 +22,14 @@ The project consists of a web application built with Node.js and Express for the
 1. Clone the repository: `git clone https://github.com/yourusername/mzansibuilds.git`
 2. Navigate to the project directory: `cd mzansibuilds`
 3. Install dependencies: `npm install`
-4. Set up MongoDB and configure environment variables in `.env`.
-5. Start the server: `npm start`
+4. Set up Firebase and configure environment variables in `.env`.
+5. Run the app: `npm run dev`
 
 ## Usage
 
 1. Open the application in your browser at `http://localhost:3000`.
 2. Log in or register a new account.
 3. Create a new project and start managing it.
-
-## Contributing
-
-Contributions are welcome. Please fork the repository and submit a pull request.
 
 ## License
 
